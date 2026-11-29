@@ -1593,7 +1593,6 @@
     <string name="lastfm_service_error">Inloggning på Last.fm är inte tillgänglig. Försök igen senare.</string>
     <string name="settings_appearance_overview">Tema, typsnitt och spelarens utseende</string>
     <string name="settings_android_auto_overview">Spellistor i bilen och mål för snabbtillägg</string>
-    <string name="settings_about_overview">Bidragsgivare, gemenskapslänkar och licenser</string>
     <string name="settings_supported_links_overview">Välj vilka YouTube-länkar som öppnas i Ondara</string>
     <string name="settings_equalizer_overview">Ljudförval, frekvensband och profiler</string>
     <string name="settings_fonts_overview">Val och import av typsnitt</string>

@@ -1928,7 +1928,6 @@
     <string name="try_again">Erneut versuchen</string>
     <string name="play_on_app">In Ondara wiedergeben</string>
     <string name="re_listen">Erneut anhören</string>
-    <string name="stands_with_palestine">Dieses Projekt steht an der Seite Palästinas</string>
     <string name="mini_player_subscribe_artist">Künstler abonnieren</string>
     <string name="mini_player_unsubscribe_artist">Künstler deabonnieren</string>
     <string name="subscribed_to_artist">%1$s abonniert</string>
@@ -2332,7 +2331,6 @@
     <string name="settings_navigation_gestures">Navigation und Gesten</string>
     <string name="settings_appearance_overview">Design, Schriftarten und Darstellung des Players</string>
     <string name="settings_android_auto_overview">Playlists fürs Auto und Ziel für schnelles Hinzufügen</string>
-    <string name="settings_about_overview">Mitwirkende, Community-Links und Lizenzen</string>
     <string name="settings_supported_links_overview">Wähle, welche YouTube-Links Ondara öffnet</string>
     <string name="settings_equalizer_overview">Klangvorgaben, Frequenzbänder und Profile</string>
     <string name="settings_fonts_overview">Schriftarten auswählen und importieren</string>

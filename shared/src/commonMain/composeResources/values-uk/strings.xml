@@ -455,7 +455,6 @@
     <string name="song_cache_location_custom_desc">Власна папка, вибрана через Storage Access Framework</string>
     <string name="settings_appearance_overview">Тема, шрифти й оформлення плеєра</string>
     <string name="settings_android_auto_overview">Списки в автомобілі та список для швидкого додавання</string>
-    <string name="settings_about_overview">Учасники проєкту, посилання спільноти й ліцензії</string>
     <string name="settings_supported_links_overview">Виберіть, які посилання YouTube відкривати в Ondara</string>
     <string name="settings_equalizer_overview">Готові налаштування звуку, смуги частот і профілі</string>
     <string name="settings_fonts_overview">Вибір та імпорт шрифтів</string>

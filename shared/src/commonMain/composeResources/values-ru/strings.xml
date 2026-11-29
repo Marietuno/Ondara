@@ -2049,7 +2049,6 @@
     <string name="lastfm_service_error">Вход в Last.fm недоступен. Повторите попытку позже.</string>
     <string name="settings_appearance_overview">Тема, шрифты и оформление плеера</string>
     <string name="settings_android_auto_overview">Плейлисты в автомобиле и список для быстрого добавления</string>
-    <string name="settings_about_overview">Участники проекта, ссылки сообщества и лицензии</string>
     <string name="settings_supported_links_overview">Выберите, какие ссылки YouTube открывать в Ondara</string>
     <string name="settings_equalizer_overview">Звуковые предустановки, полосы частот и профили</string>
     <string name="settings_fonts_overview">Выбор и импорт шрифтов</string>
@@ -2430,7 +2429,6 @@
     <string name="try_again">Попробовать ещё раз</string>
     <string name="play_on_app">Воспроизвести в Ondara</string>
     <string name="re_listen">Прослушать ещё раз</string>
-    <string name="stands_with_palestine">Этот проект поддерживает Палестину</string>
     <string name="about_play_favorite_song">Включить любимую песню этого участника?</string>
     <string name="recognition_match_found">Найдено совпадение</string>
     <string name="recognition_listening_hint">Поднесите телефон к источнику музыки</string>

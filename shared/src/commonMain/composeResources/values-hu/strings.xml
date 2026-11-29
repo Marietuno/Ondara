@@ -440,7 +440,6 @@
 
     <string name="settings_appearance_overview">Téma, betűtípusok és a lejátszó megjelenése</string>
     <string name="settings_android_auto_overview">Autós lejátszási listák és a gyors hozzáadás célja</string>
-    <string name="settings_about_overview">Közreműködők, közösségi hivatkozások és licencek</string>
     <string name="settings_supported_links_overview">Válaszd ki, mely YouTube-hivatkozásokat nyissa meg a Ondara</string>
     <string name="settings_equalizer_overview">Előre beállított hangzások, frekvenciasávok és profilok</string>
     <string name="settings_fonts_overview">Betűtípusok kiválasztása és importálása</string>

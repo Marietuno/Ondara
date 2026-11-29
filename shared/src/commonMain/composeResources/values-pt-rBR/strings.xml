@@ -1968,7 +1968,6 @@
     <string name="try_again">Tente novamente</string>
     <string name="play_on_app">Reproduzir no Ondara</string>
     <string name="re_listen">Ouvir novamente</string>
-    <string name="stands_with_palestine">Este projeto está com a Palestina</string>
     <string name="mini_player_subscribe_artist">Inscrever-se no artista</string>
     <string name="mini_player_unsubscribe_artist">Cancelar inscrição no artista</string>
     <string name="ai_test_connection_description">Envie uma solicitação de letra de exemplo usando suas configurações atuais</string>
@@ -2219,7 +2218,6 @@
     <string name="download_filter_unavailable">Não foi possível carregar a playlist completamente. Mostrando todos os downloads. Tente novamente para aplicar o filtro da playlist.</string>
     <string name="settings_appearance_overview">Tema, fontes e aparência do reprodutor</string>
     <string name="settings_android_auto_overview">Playlists no carro e destino para adição rápida</string>
-    <string name="settings_about_overview">Colaboradores, links da comunidade e licenças</string>
     <string name="settings_supported_links_overview">Escolha quais links do YouTube abrem no Ondara</string>
     <string name="settings_equalizer_overview">Predefinições de som, bandas de frequência e perfis</string>
     <string name="settings_fonts_overview">Seleção e importação de fontes</string>

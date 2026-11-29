@@ -2012,7 +2012,6 @@
     <string name="try_again">Spróbuj ponownie</string>
     <string name="play_on_app">Odtwórz w Ondara</string>
     <string name="re_listen">Rozpoznaj ponownie</string>
-    <string name="stands_with_palestine">Ten projekt wspiera Palestynę</string>
     <string name="mini_player_subscribe_artist">Subskrybuj wykonawcę</string>
     <string name="mini_player_unsubscribe_artist">Anuluj subskrypcję wykonawcy</string>
     <string name="updates_installing_title">Instalowanie aktualizacji</string>
@@ -2422,7 +2421,6 @@
     <string name="no_bio_title">Brak dostępnej biografii</string>
     <string name="settings_appearance_overview">Motyw, czcionki i wygląd odtwarzacza</string>
     <string name="settings_android_auto_overview">Playlisty w samochodzie i cel szybkiego dodawania</string>
-    <string name="settings_about_overview">Współtwórcy, odnośniki społeczności i licencje</string>
     <string name="settings_supported_links_overview">Wybierz, które linki YouTube otwierają się w Ondara</string>
     <string name="settings_equalizer_overview">Presety dźwięku, pasma częstotliwości i profile</string>
     <string name="settings_fonts_overview">Wybór i import czcionek</string>

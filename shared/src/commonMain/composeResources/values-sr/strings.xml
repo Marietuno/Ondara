@@ -1060,7 +1060,6 @@
     <string name="import_error_file_read_failed">Датотека плејлисте није могла да се прочита. Изаберите је поново и одобрите приступ датотеци.</string>
     <string name="settings_appearance_overview">Tema, fontovi i izgled plejera</string>
     <string name="settings_android_auto_overview">Plejliste u automobilu i odredište za brzo dodavanje</string>
-    <string name="settings_about_overview">Saradnici, veze zajednice i licence</string>
     <string name="settings_supported_links_overview">Izaberite koje YouTube veze se otvaraju u Ondara</string>
     <string name="settings_equalizer_overview">Zvučne postavke, frekvencijski opsezi i profili</string>
     <string name="settings_fonts_overview">Izbor i uvoz fontova</string>

@@ -270,7 +270,6 @@
 
     <string name="settings_appearance_overview">Tema, skrifttyper og afspillerens udseende</string>
     <string name="settings_android_auto_overview">Playlister i bilen og mål for hurtig tilføjelse</string>
-    <string name="settings_about_overview">Bidragydere, fællesskabslinks og licenser</string>
     <string name="settings_supported_links_overview">Vælg, hvilke YouTube-links der åbnes i Ondara</string>
     <string name="settings_equalizer_overview">Lydforudindstillinger, frekvensbånd og profiler</string>
     <string name="settings_fonts_overview">Valg og import af skrifttyper</string>

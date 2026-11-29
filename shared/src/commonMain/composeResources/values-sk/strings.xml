@@ -1098,7 +1098,6 @@
     <string name="views">Zhliadnutia</string>
     <string name="settings_appearance_overview">Motív, písma a vzhľad prehrávača</string>
     <string name="settings_android_auto_overview">Playlisty v aute a cieľ rýchleho pridávania</string>
-    <string name="settings_about_overview">Prispievatelia, odkazy komunity a licencie</string>
     <string name="settings_supported_links_overview">Vyberte, ktoré odkazy YouTube sa majú otvárať v Ondara</string>
     <string name="settings_equalizer_overview">Zvukové predvoľby, frekvenčné pásma a profily</string>
     <string name="settings_fonts_overview">Výber a import písiem</string>

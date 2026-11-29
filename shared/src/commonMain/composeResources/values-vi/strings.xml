@@ -431,7 +431,6 @@
     <string name="song_cache_location_custom_desc">Thư mục tùy chỉnh được chọn qua Storage Access Framework</string>
     <string name="settings_appearance_overview">Giao diện, phông chữ và hình thức trình phát</string>
     <string name="settings_android_auto_overview">Danh sách phát trên xe và đích thêm nhanh</string>
-    <string name="settings_about_overview">Người đóng góp, liên kết cộng đồng và giấy phép</string>
     <string name="settings_supported_links_overview">Chọn các liên kết YouTube sẽ mở bằng Ondara</string>
     <string name="settings_equalizer_overview">Thiết lập âm thanh có sẵn, dải tần và cấu hình</string>
     <string name="settings_fonts_overview">Chọn và nhập phông chữ</string>
@@ -2270,7 +2269,6 @@
     <string name="try_again">Thử lại</string>
     <string name="play_on_app">Phát trong Ondara</string>
     <string name="re_listen">Nghe lại</string>
-    <string name="stands_with_palestine">Dự án này ủng hộ Palestine</string>
     <string name="about_play_favorite_song">Bạn có muốn phát bài hát yêu thích của họ không?</string>
     <string name="recognition_match_found">Đã tìm thấy kết quả</string>
     <string name="recognition_listening_hint">Đưa điện thoại lại gần nguồn nhạc</string>

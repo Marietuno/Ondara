@@ -1266,7 +1266,6 @@
 
     <string name="settings_appearance_overview">Thema, lettertypes en weergave van de speler</string>
     <string name="settings_android_auto_overview">Playlists voor in de auto en bestemming voor snel toevoegen</string>
-    <string name="settings_about_overview">Bijdragers, communitylinks en licenties</string>
     <string name="settings_supported_links_overview">Kies welke YouTube-links in Ondara openen</string>
     <string name="settings_equalizer_overview">Geluidsvoorinstellingen, frequentiebanden en profielen</string>
     <string name="settings_fonts_overview">Lettertypes kiezen en importeren</string>

@@ -436,7 +436,6 @@
 
     <string name="settings_appearance_overview">Θέμα, γραμματοσειρές και εμφάνιση αναπαραγωγέα</string>
     <string name="settings_android_auto_overview">Λίστες αυτοκινήτου και προορισμός γρήγορης προσθήκης</string>
-    <string name="settings_about_overview">Συντελεστές, σύνδεσμοι κοινότητας και άδειες</string>
     <string name="settings_supported_links_overview">Επιλέξτε ποιοι σύνδεσμοι YouTube ανοίγουν στο Ondara</string>
     <string name="settings_equalizer_overview">Προεπιλογές ήχου, ζώνες συχνοτήτων και προφίλ</string>
     <string name="settings_fonts_overview">Επιλογή και εισαγωγή γραμματοσειρών</string>

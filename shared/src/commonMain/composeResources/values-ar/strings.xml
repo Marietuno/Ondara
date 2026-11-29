@@ -582,7 +582,6 @@
     <string name="remove_all_downloads">حذف كل التحميلات</string>
     <string name="settings_appearance_overview">المظهر والخطوط وشكل المشغل</string>
     <string name="settings_android_auto_overview">قوائم التشغيل في السيارة ووجهة الإضافة السريعة</string>
-    <string name="settings_about_overview">المساهمون وروابط المجتمع والتراخيص</string>
     <string name="settings_supported_links_overview">اختر روابط YouTube التي تُفتح في Ondara</string>
     <string name="settings_equalizer_overview">إعدادات الصوت المسبقة ونطاقات التردد وملفات الضبط</string>
     <string name="settings_fonts_overview">اختيار الخطوط واستيرادها</string>

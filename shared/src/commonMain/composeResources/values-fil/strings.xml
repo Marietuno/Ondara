@@ -1906,7 +1906,6 @@
     <string name="lastfm_service_error">Hindi available ang pag-sign in sa Last.fm. Pakisubukan muli mamaya.</string>
     <string name="settings_appearance_overview">Tema, mga font, at hitsura ng player</string>
     <string name="settings_android_auto_overview">Mga playlist sa sasakyan at patutunguhan ng mabilisang pagdagdag</string>
-    <string name="settings_about_overview">Mga nag-ambag, link ng komunidad, at lisensya</string>
     <string name="settings_supported_links_overview">Piliin kung aling mga link ng YouTube ang bubukas sa Ondara</string>
     <string name="settings_equalizer_overview">Mga preset ng tunog, frequency band, at profile</string>
     <string name="settings_fonts_overview">Pagpili at pag-import ng font</string>

@@ -592,7 +592,6 @@
     <string name="lastfm_service_error">暫時無法登入 Last.fm。請稍後再試。</string>
     <string name="settings_appearance_overview">主題、字型與播放器外觀</string>
     <string name="settings_android_auto_overview">車用播放清單與快速加入的目標清單</string>
-    <string name="settings_about_overview">貢獻者、社群連結與授權條款</string>
     <string name="settings_supported_links_overview">選擇哪些 YouTube 連結透過 Ondara 開啟</string>
     <string name="settings_equalizer_overview">音效預設、頻段與設定檔</string>
     <string name="settings_fonts_overview">字型選擇與字型匯入</string>

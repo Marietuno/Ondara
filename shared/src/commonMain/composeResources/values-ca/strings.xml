@@ -2029,7 +2029,6 @@
     <string name="try_again">Torna-ho a intentar</string>
     <string name="play_on_app">Reprodueix a Ondara</string>
     <string name="re_listen">Reescolta</string>
-    <string name="stands_with_palestine">Aquest projecte es solidaritza amb Palestina</string>
     <string name="recognition_match_found">Coincidència trobada</string>
     <string name="recognition_listening_hint">Mantén el teu telèfon a prop de la música</string>
     <string name="no_recognized_songs_hint">Les cançons que identifiquis apareixeran aquí.</string>
@@ -2156,7 +2155,6 @@
     <string name="lastfm_service_error">L’inici de sessió a Last.fm no està disponible. Torna-ho a provar més tard.</string>
     <string name="settings_appearance_overview">Tema, fonts i aspecte del reproductor</string>
     <string name="settings_android_auto_overview">Llistes al cotxe i destinació per afegir ràpidament</string>
-    <string name="settings_about_overview">Col·laboradors, enllaços de la comunitat i llicències</string>
     <string name="settings_supported_links_overview">Tria quins enllaços de YouTube s’obren amb Ondara</string>
     <string name="settings_equalizer_overview">Predefinicions de so, bandes de freqüència i perfils</string>
     <string name="settings_fonts_overview">Selecció i importació de fonts</string>

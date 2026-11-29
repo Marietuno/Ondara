@@ -35,6 +35,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.about
+import com.metrolist.shared.generated.resources.about_based_on_metrolist
 import com.metrolist.shared.generated.resources.brand_discord
 import com.metrolist.shared.generated.resources.brand_github
 import com.metrolist.shared.generated.resources.brand_telegram
@@ -88,6 +89,7 @@ fun rememberAboutScreenText(): AboutScreenText =
         discord = sharedStringResource(Res.string.brand_discord),
         telegram = sharedStringResource(Res.string.brand_telegram),
         github = sharedStringResource(Res.string.brand_github),
+        basedOn = sharedStringResource(Res.string.about_based_on_metrolist),
         license = sharedStringResource(Res.string.credits_license_name),
         licenseDescription = sharedStringResource(Res.string.credits_license_desc),
     )
@@ -134,105 +136,22 @@ data class AboutContributor(
     val githubUrl: String? = githubHandle?.let { "https://github.com/$it" }
 }
 
+// Ondara is created and maintained by one person; the original project is credited through its own link.
 object AboutContributors {
     val lead: AboutContributor =
         AboutContributor(
-            name = "Mo Agamy",
+            name = "Marietuno",
             role = AboutContributorRole.CREATOR,
-            githubHandle = "mostafaalagamy",
-            sponsorUrl = "https://buymeacoffee.com/mostafaalagamy",
+            githubHandle = "Marietuno",
             avatarShape = AboutAvatarShape.COOKIE_9_SIDED,
-            favoriteSongVideoId = "Mh2JWGWvy_Y",
         )
-
-    val leads: List<AboutContributor> =
-        listOf(
-            AboutContributor(
-                name = "Lamp",
-                role = AboutContributorRole.DESKTOP_LEAD,
-                githubHandle = "l6t9",
-                websiteUrl = "https://lampu.dev",
-                sponsorUrl = "https://github.com/sponsors/l6t9",
-                avatarShape = AboutAvatarShape.COOKIE_9_SIDED,
-            ),
-            AboutContributor(
-                name = "Nyx",
-                role = AboutContributorRole.ANDROID_LEAD,
-                githubHandle = "nyxiereal",
-                websiteUrl = "https://nyx.meowery.eu",
-                sponsorUrl = "https://github.com/sponsors/nyxiereal",
-                avatarShape = AboutAvatarShape.COOKIE_9_SIDED,
-            ),
-        ).sortedBy { it.name.lowercase() }
-
-    val collaborators: List<AboutContributor> =
-        listOf(
-            AboutContributor(
-                name = "Adriel O'Connel",
-                role = AboutContributorRole.MULTIPLATFORM_DEVELOPMENT,
-                githubHandle = "adrielGGmotion",
-                sponsorUrl = "https://github.com/sponsors/adrielGGmotion",
-                avatarShape = AboutAvatarShape.COOKIE_4_SIDED,
-                favoriteSongVideoId = "m2zUrruKjDQ",
-            ),
-            AboutContributor(
-                name = "Show",
-                role = AboutContributorRole.ANDROID_DESIGNER,
-                githubHandle = "showtc",
-                avatarShape = AboutAvatarShape.COOKIE_6_SIDED,
-            ),
-            AboutContributor(
-                name = "Ibra Al Tabian",
-                role = AboutContributorRole.LYRICS_UI_SERVICES,
-                githubHandle = "ibratabian17",
-                sponsorUrl = "https://ko-fi.com/ibratabian17",
-                avatarShape = AboutAvatarShape.SUNNY,
-            ),
-            AboutContributor(
-                name = "Ismail Tiryaki",
-                role = AboutContributorRole.MULTIPLATFORM_DEVELOPMENT,
-                githubHandle = "isotjs",
-                websiteUrl = "https://ismailtiryaki.dev",
-                avatarShape = AboutAvatarShape.GEM,
-                favoriteSongVideoId = "NdAYM9Voudg",
-            ),
-            AboutContributor(
-                name = "Alessio Attilio",
-                role = AboutContributorRole.MULTIPLATFORM_DEVELOPMENT,
-                githubHandle = "kairosci",
-                websiteUrl = "https://kairosci.vercel.app",
-                sponsorUrl = "https://github.com/sponsors/kairosci",
-                avatarShape = AboutAvatarShape.COOKIE_6_SIDED,
-            ),
-            AboutContributor(
-                name = "Applxcake",
-                role = AboutContributorRole.MACOS_DEVELOPMENT,
-                githubHandle = "applxcake",
-                sponsorUrl = "https://github.com/sponsors/applxcake",
-                avatarShape = AboutAvatarShape.PUFFY_DIAMOND,
-            ),
-            AboutContributor(
-                name = "AlexxBytes",
-                role = AboutContributorRole.DESKTOP_DEVELOPMENT,
-                githubHandle = "alexxbytes",
-                sponsorUrl = "https://github.com/sponsors/alexxbytes",
-                avatarShape = AboutAvatarShape.COOKIE_4_SIDED,
-            ),
-            AboutContributor(
-                name = "Tryfle",
-                role = AboutContributorRole.MACOS_DEVELOPMENT,
-                githubHandle = "Tryflle",
-                avatarShape = AboutAvatarShape.BURST,
-            ),
-        ).sortedBy { it.name.lowercase() }
-
-    val all: List<AboutContributor> = listOf(lead) + leads + collaborators
 }
 
 enum class AboutCommunityLinkKind {
     DISCORD,
     TELEGRAM,
     REPOSITORY,
+    ORIGINAL_PROJECT,
     LICENSE,
 }
 
@@ -243,13 +162,12 @@ data class AboutCommunityLink(
 
 val aboutCommunityLinks: List<AboutCommunityLink> =
     listOf(
-        AboutCommunityLink(AboutCommunityLinkKind.DISCORD, "https://discord.com/invite/zrdbeRG2Mt"),
-        AboutCommunityLink(AboutCommunityLinkKind.TELEGRAM, "https://t.me/metrolistapp"),
-        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/MetrolistGroup/Metrolist"),
+        AboutCommunityLink(AboutCommunityLinkKind.REPOSITORY, "https://github.com/Marietuno/Ondara"),
+        AboutCommunityLink(AboutCommunityLinkKind.ORIGINAL_PROJECT, "https://github.com/MetrolistGroup/Metrolist"),
     )
 
 val aboutLicenseLink: AboutCommunityLink =
-    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/MetrolistGroup/Metrolist/blob/main/LICENSE")
+    AboutCommunityLink(AboutCommunityLinkKind.LICENSE, "https://github.com/Marietuno/Ondara/blob/main/LICENSE")
 
 data class AboutScreenText(
     val title: String,
@@ -271,6 +189,7 @@ data class AboutScreenText(
     val discord: String,
     val telegram: String,
     val github: String,
+    val basedOn: String,
     val license: String,
     val licenseDescription: String,
 ) {
@@ -295,6 +214,7 @@ data class AboutScreenText(
             AboutCommunityLinkKind.DISCORD -> discord
             AboutCommunityLinkKind.TELEGRAM -> telegram
             AboutCommunityLinkKind.REPOSITORY -> github
+            AboutCommunityLinkKind.ORIGINAL_PROJECT -> basedOn
             AboutCommunityLinkKind.LICENSE -> license
         }
 }
@@ -313,6 +233,7 @@ internal fun CommunitySection(
                             AboutCommunityLinkKind.DISCORD -> MetrolistIconsBrand.Discord
                             AboutCommunityLinkKind.TELEGRAM -> MetrolistIconsBrand.Telegram
                             AboutCommunityLinkKind.REPOSITORY -> MetrolistIconsBrand.Github
+                            AboutCommunityLinkKind.ORIGINAL_PROJECT -> MetrolistIcons.Outlined.Info
                             AboutCommunityLinkKind.LICENSE -> MetrolistIcons.Outlined.Info
                         },
                     title = text.communityLabel(link.kind),

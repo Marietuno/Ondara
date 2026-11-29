@@ -1521,7 +1521,6 @@
     <string name="try_again">Coba lagi</string>
     <string name="play_on_app">Putar di Ondara</string>
     <string name="re_listen">Dengarkan lagi</string>
-    <string name="stands_with_palestine">Proyek ini mendukung Palestina</string>
     <string name="mini_player_subscribe_artist">Berlangganan artis</string>
     <string name="playlist_order_original">Urutan playlist</string>
     <string name="subscribed_to_artist">Berlangganan ke %1$s</string>
@@ -2332,7 +2331,6 @@
     <string name="menu_redo">Redo</string>
     <string name="settings_appearance_overview">Tema, font, dan tampilan pemutar</string>
     <string name="settings_android_auto_overview">Playlist di mobil dan tujuan tambah cepat</string>
-    <string name="settings_about_overview">Kontributor, tautan komunitas, dan lisensi</string>
     <string name="settings_supported_links_overview">Pilih tautan YouTube yang dibuka di Ondara</string>
     <string name="settings_equalizer_overview">Preset suara, pita frekuensi, dan profil</string>
     <string name="settings_fonts_overview">Pemilihan dan impor font</string>

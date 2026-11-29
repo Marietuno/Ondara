@@ -1991,7 +1991,6 @@
     <string name="try_again">Zkusit znova</string>
     <string name="play_on_app">Přehrát na Metrolistu</string>
     <string name="re_listen">Poslechnout znovu</string>
-    <string name="stands_with_palestine">Tento projekt podporuje Palestinu</string>
     <string name="mini_player_subscribe_artist">Odebírat umělce</string>
     <string name="mini_player_unsubscribe_artist">Zrušit odběr umělce</string>
     <string name="ai_provider_group_services">Překladatelské služby</string>
@@ -2222,7 +2221,6 @@
     <string name="remove_all_downloads">Odstranit všechny stažené soubory</string>
     <string name="settings_appearance_overview">Motiv, písma a vzhled přehrávače</string>
     <string name="settings_android_auto_overview">Playlisty v autě a cíl rychlého přidávání</string>
-    <string name="settings_about_overview">Přispěvatelé, odkazy komunity a licence</string>
     <string name="settings_supported_links_overview">Vyberte, které odkazy YouTube se mají otevírat v Ondara</string>
     <string name="settings_equalizer_overview">Zvukové předvolby, frekvenční pásma a profily</string>
     <string name="settings_fonts_overview">Výběr a import písem</string>

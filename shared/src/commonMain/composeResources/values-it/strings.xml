@@ -1966,7 +1966,6 @@
     <string name="try_again">Riprova</string>
     <string name="play_on_app">Riproduci su Ondara</string>
     <string name="re_listen">Riascolta</string>
-    <string name="stands_with_palestine">Questo progetto supporta la Palestina</string>
     <string name="mini_player_subscribe_artist">Iscriviti all\u0027artista</string>
     <string name="mini_player_unsubscribe_artist">Disiscriviti dall\u0027artista</string>
     <string name="subscribed_to_artist">Ti sei iscritto a %1$s</string>
@@ -2435,7 +2434,6 @@
     <string name="updates_share_apk_error">Impossibile preparare l'APK per la condivisione.</string>
     <string name="settings_appearance_overview">Tema, font e aspetto del lettore</string>
     <string name="settings_android_auto_overview">Playlist in auto e destinazione per le aggiunte rapide</string>
-    <string name="settings_about_overview">Collaboratori, collegamenti della comunità e licenze</string>
     <string name="settings_supported_links_overview">Scegli quali link di YouTube aprire in Ondara</string>
     <string name="settings_equalizer_overview">Preimpostazioni audio, bande di frequenza e profili</string>
     <string name="settings_fonts_overview">Scelta e importazione dei font</string>

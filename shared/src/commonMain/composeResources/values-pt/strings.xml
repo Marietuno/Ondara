@@ -844,7 +844,6 @@
     <string name="lastfm_service_error">O início de sessão no Last.fm está indisponível. Tenta novamente mais tarde.</string>
     <string name="settings_appearance_overview">Tema, tipos de letra e aspeto do leitor</string>
     <string name="settings_android_auto_overview">Listas no carro e destino para adição rápida</string>
-    <string name="settings_about_overview">Colaboradores, ligações da comunidade e licenças</string>
     <string name="settings_supported_links_overview">Escolha as ligações do YouTube que abrem no Ondara</string>
     <string name="settings_equalizer_overview">Predefinições de som, bandas de frequência e perfis</string>
     <string name="settings_fonts_overview">Seleção e importação de tipos de letra</string>

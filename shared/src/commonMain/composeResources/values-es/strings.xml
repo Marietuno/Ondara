@@ -2050,7 +2050,6 @@
     <string name="try_again">Intenta de nuevo</string>
     <string name="play_on_app">Reproducir en Ondara</string>
     <string name="re_listen">Escuchar de nuevo</string>
-    <string name="stands_with_palestine">Este proyecto está con Palestina</string>
     <string name="recognition_match_found">Coincidencia encontrada</string>
     <string name="recognition_listening_hint">Mantén tu teléfono cerca de la música</string>
     <string name="no_recognized_songs_hint">Las canciones que identifiques aparecerán aquí.</string>
@@ -2177,7 +2176,7 @@
     <string name="lastfm_service_error">El inicio de sesión en Last.fm no está disponible. Inténtalo de nuevo más tarde.</string>
     <string name="settings_appearance_overview">Tema, fuentes y aspecto del reproductor</string>
     <string name="settings_android_auto_overview">Listas para el coche y destino de adición rápida</string>
-    <string name="settings_about_overview">Colaboradores, enlaces de la comunidad y licencias</string>
+    <string name="settings_about_overview">Creador, enlaces del proyecto y licencia</string>
     <string name="settings_supported_links_overview">Elige qué enlaces de YouTube se abren en Ondara</string>
     <string name="settings_equalizer_overview">Preajustes de sonido, bandas de frecuencia y perfiles</string>
     <string name="settings_fonts_overview">Selección e importación de fuentes</string>
@@ -2262,6 +2261,7 @@
     <string name="credits_multiplatform_developer">Desarrollador multiplataforma</string>
     <string name="credits_collaborators_section">Colaboradores</string>
     <string name="credits_creator_section">Creador</string>
+    <string name="about_based_on_metrolist">Basado en Metrolist</string>
     <string name="advanced">Avanzado</string>
     <string name="integration_on">Activado</string>
     <string name="integration_off">Desactivado</string>

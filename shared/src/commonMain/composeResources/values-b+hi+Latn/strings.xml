@@ -860,7 +860,6 @@
 
     <string name="settings_appearance_overview">Theme, fonts aur player ka roop</string>
     <string name="settings_android_auto_overview">Car ki playlists aur jaldi jodne ki manzil</string>
-    <string name="settings_about_overview">Yogdan dene wale, samuday ke links aur license</string>
     <string name="settings_supported_links_overview">Chune ki kaun se YouTube links Ondara me khulenge</string>
     <string name="settings_equalizer_overview">Aawaz ke presets, frequency bands aur profiles</string>
     <string name="settings_fonts_overview">Font chunna aur import karna</string>

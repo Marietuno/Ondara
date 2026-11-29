@@ -431,7 +431,6 @@
     <string name="song_cache_location_custom_desc">Storage Access Framework で選択したカスタムフォルダ</string>
     <string name="settings_appearance_overview">テーマ、フォント、プレーヤーの外観</string>
     <string name="settings_android_auto_overview">車載用プレイリストとクイック追加先</string>
-    <string name="settings_about_overview">貢献者、コミュニティのリンク、ライセンス</string>
     <string name="settings_supported_links_overview">Ondara で開く YouTube リンクを選択</string>
     <string name="settings_equalizer_overview">音質プリセット、周波数帯域、プロファイル</string>
     <string name="settings_fonts_overview">フォントの選択とインポート</string>

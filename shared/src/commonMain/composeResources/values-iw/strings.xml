@@ -448,7 +448,6 @@
 
     <string name="settings_appearance_overview">ערכת נושא, גופנים ומראה הנגן</string>
     <string name="settings_android_auto_overview">רשימות השמעה ברכב ויעד להוספה מהירה</string>
-    <string name="settings_about_overview">תורמים, קישורי קהילה ורישיונות</string>
     <string name="settings_supported_links_overview">בחירת קישורי YouTube שייפתחו ב-Ondara</string>
     <string name="settings_equalizer_overview">הגדרות צליל מוכנות, תחומי תדרים ופרופילים</string>
     <string name="settings_fonts_overview">בחירה וייבוא של גופנים</string>

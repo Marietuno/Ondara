@@ -432,7 +432,6 @@
 
     <string name="settings_appearance_overview">테마, 글꼴 및 플레이어 모양</string>
     <string name="settings_android_auto_overview">차량용 재생목록과 빠른 추가 대상</string>
-    <string name="settings_about_overview">기여자, 커뮤니티 링크 및 라이선스</string>
     <string name="settings_supported_links_overview">Metrolist에서 열 YouTube 링크 선택</string>
     <string name="settings_equalizer_overview">음향 프리셋, 주파수 대역 및 프로필</string>
     <string name="settings_fonts_overview">글꼴 선택 및 가져오기</string>

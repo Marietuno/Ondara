@@ -1985,7 +1985,6 @@
     <string name="try_again">Încearcă din nou</string>
     <string name="play_on_app">Redă pe Ondara</string>
     <string name="re_listen">Ascultă din nou</string>
-    <string name="stands_with_palestine">Acest proiect ține cu Palestina</string>
     <string name="mini_player_subscribe_artist">Abonează-te la artist</string>
     <string name="mini_player_unsubscribe_artist">Dezabonează-te de la artist</string>
     <string name="subscribed_to_artist">Te-ai abonat la %1$s</string>
@@ -2397,7 +2396,6 @@
     <string name="playlist_removed_from_youtube">Acest playlist nu mai este disponibil pe YouTube music și a fost eliminat din biblioteca ta. Melodiile descărcate sunt încă disponibile.</string>
     <string name="settings_appearance_overview">Temă, fonturi și aspectul playerului</string>
     <string name="settings_android_auto_overview">Playlisturi pentru condus și destinația adăugării rapide</string>
-    <string name="settings_about_overview">Contribuitori, linkuri ale comunității și licențe</string>
     <string name="settings_supported_links_overview">Alege ce linkuri YouTube se deschid în Ondara</string>
     <string name="settings_equalizer_overview">Presetări de sunet, benzi de frecvență și profiluri</string>
     <string name="settings_fonts_overview">Selectarea și importarea fonturilor</string>

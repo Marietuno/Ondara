@@ -265,7 +265,6 @@
 
     <string name="settings_appearance_overview">تھیم، فونٹس اور پلیئر کی شکل</string>
     <string name="settings_android_auto_overview">گاڑی کی پلے لسٹس اور فوری اضافے کی منزل</string>
-    <string name="settings_about_overview">تعاون کرنے والے، کمیونٹی کے لنکس اور لائسنس</string>
     <string name="settings_supported_links_overview">منتخب کریں کہ کون سے YouTube لنکس Ondara میں کھلیں</string>
     <string name="settings_equalizer_overview">آواز کی پہلے سے تیار ترتیبات، فریکوئنسی بینڈز اور پروفائلز</string>
     <string name="settings_fonts_overview">فونٹ کا انتخاب اور درآمد</string>

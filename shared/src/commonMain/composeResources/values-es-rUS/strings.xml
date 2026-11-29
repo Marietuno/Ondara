@@ -2084,7 +2084,7 @@
     <string name="lastfm_service_error">El inicio de sesión en Last.fm no está disponible. Inténtalo de nuevo más tarde.</string>
     <string name="settings_appearance_overview">Tema, fuentes y aspecto del reproductor</string>
     <string name="settings_android_auto_overview">Listas para el coche y destino de adición rápida</string>
-    <string name="settings_about_overview">Colaboradores, enlaces de la comunidad y licencias</string>
+    <string name="settings_about_overview">Creador, enlaces del proyecto y licencia</string>
     <string name="settings_supported_links_overview">Elige qué enlaces de YouTube se abren en Ondara</string>
     <string name="settings_equalizer_overview">Preajustes de sonido, bandas de frecuencia y perfiles</string>
     <string name="settings_fonts_overview">Selección e importación de fuentes</string>

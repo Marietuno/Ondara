@@ -430,7 +430,6 @@
 
     <string name="settings_appearance_overview">Tema, skrifttyper og spillerens utseende</string>
     <string name="settings_android_auto_overview">Spillelister i bilen og mål for rask tilføying</string>
-    <string name="settings_about_overview">Bidragsytere, fellesskapslenker og lisenser</string>
     <string name="settings_supported_links_overview">Velg hvilke YouTube-lenker som åpnes i Ondara</string>
     <string name="settings_equalizer_overview">Lydforvalg, frekvensbånd og profiler</string>
     <string name="settings_fonts_overview">Valg og import av skrifttyper</string>

@@ -1932,7 +1932,6 @@
     <string name="try_again">Réessayer</string>
     <string name="play_on_app">Écouter sur Ondara</string>
     <string name="re_listen">Recommencer</string>
-    <string name="stands_with_palestine">Ce projet soutient la Palestine</string>
     <string name="cd_account_menu">Menu de l\u0027application</string>
     <string name="automatic_mode">Automatique</string>
     <string name="manual_translate_this_track">Manuel : traduire ce titre</string>
@@ -2175,7 +2174,6 @@
     <string name="edit_in_metroeq">Modifier dans MetroEQ</string>
     <string name="settings_appearance_overview">Thème, polices et apparence du lecteur</string>
     <string name="settings_android_auto_overview">Playlists en voiture et destination des ajouts rapides</string>
-    <string name="settings_about_overview">Contributeurs, liens communautaires et licences</string>
     <string name="settings_supported_links_overview">Choisissez les liens YouTube qui s'ouvrent dans Ondara</string>
     <string name="settings_equalizer_overview">Préréglages audio, bandes de fréquences et profils</string>
     <string name="settings_fonts_overview">Choix et importation de polices</string>

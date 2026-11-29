@@ -530,7 +530,6 @@
 
     <string name="settings_appearance_overview">پوسته، قلم‌ها و ظاهر پخش‌کننده</string>
     <string name="settings_android_auto_overview">فهرست‌های پخش خودرو و مقصد افزودن سریع</string>
-    <string name="settings_about_overview">مشارکت‌کنندگان، پیوندهای انجمن و مجوزها</string>
     <string name="settings_supported_links_overview">انتخاب پیوندهای YouTube که با Ondara باز می‌شوند</string>
     <string name="settings_equalizer_overview">پیش‌تنظیم‌های صدا، باندهای فرکانسی و نمایه‌ها</string>
     <string name="settings_fonts_overview">انتخاب و وارد کردن قلم</string>

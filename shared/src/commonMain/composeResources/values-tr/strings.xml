@@ -1951,7 +1951,6 @@
     <string name="lastfm_service_error">Last.fm oturum açma kullanılamıyor. Lütfen daha sonra tekrar deneyin.</string>
     <string name="settings_appearance_overview">Tema, yazı tipleri ve müzik çaların görünümü</string>
     <string name="settings_android_auto_overview">Araç çalma listeleri ve hızlı ekleme hedefi</string>
-    <string name="settings_about_overview">Katkıda bulunanlar, topluluk bağlantıları ve lisanslar</string>
     <string name="settings_supported_links_overview">Hangi YouTube bağlantılarının Ondara'te açılacağını seçin</string>
     <string name="settings_equalizer_overview">Ses ön ayarları, frekans bantları ve profiller</string>
     <string name="settings_fonts_overview">Yazı tipi seçimi ve içe aktarma</string>
@@ -2271,7 +2270,6 @@
     <string name="try_again">Tekrar deneyin</string>
     <string name="play_on_app">Ondara'te çal</string>
     <string name="re_listen">Tekrar dinle</string>
-    <string name="stands_with_palestine">Bu proje Filistin'i desteklemektedir</string>
     <string name="about_play_favorite_song">En sevdikleri şarkıyı çalmak ister misiniz?</string>
     <string name="recognition_match_found">Eşleşme bulundu</string>
     <string name="recognition_listening_hint">Telefonunuzu müziğe yakın tutun</string>
