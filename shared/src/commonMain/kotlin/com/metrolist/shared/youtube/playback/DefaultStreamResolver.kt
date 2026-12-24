@@ -645,12 +645,13 @@ class DefaultStreamResolver(
     ): PlaybackResource {
         val startTime = Clock.System.now().toEpochMilliseconds()
         val failureKey = FailureKey(videoId, sessionFingerprint, networkState().cacheScope())
-        val excludedClients =
+        val recordedFailures =
             stateMutex.withLock {
                 val active = failedProfiles[failureKey].orEmpty().filterValues { it > startTime }
                 if (active.isEmpty()) failedProfiles.remove(failureKey) else failedProfiles[failureKey] = active.toMutableMap()
-                active.keys + excludedProfiles
+                active.keys
             }
+        val excludedClients = recordedFailures + excludedProfiles
         YtLogger.d(TAG, "resolve start hints=${hints.diagnosticSummary()} quality=$audioQuality")
         PlaybackEventLog.info(
             PlaybackEventKind.RESOLVE,
@@ -859,24 +860,31 @@ class DefaultStreamResolver(
             }
         var preferredTimedOut = deferredProfiles.isNotEmpty()
         // Prefer tokenless audio after rejected web tokens without bypassing video-capable clients.
-        val tokenlessStream =
+        val tokenlessClients =
             if (WebPoTokenHealth.tokensRejected() && !extractHints.wantVideo && !isLive && !extractHints.sabrFirst &&
-                extractHints.playbackClientOverrideId == null &&
-                extractHints.isUploaded != true && WebPoTokenHealth.TOKENLESS_AUDIO_PROFILE !in excludedClients
+                extractHints.playbackClientOverrideId == null && extractHints.isUploaded != true
             ) {
+                buildList {
+                    add(WebPoTokenHealth.TOKENLESS_AUDIO_CLIENT)
+                    // The other web clients carry the same rejected token, so this song needs a stream without one.
+                    if (excludedClients.any { it.endsWith("__po") } || recordedFailures.any { it.contains("_SABR__") }) {
+                        if (extractHints.allowSabr) add(WebPoTokenHealth.TOKENLESS_SABR_CLIENT)
+                        if (extractHints.allowProgressive) add(WebPoTokenHealth.TOKENLESS_PROGRESSIVE_CLIENT)
+                    }
+                }.filterNot { it in excludedClients || "${it}__nopo" in excludedClients }
+            } else {
+                emptyList()
+            }
+        val tokenlessStream =
+            tokenlessClients.firstNotNullOfOrNull { client ->
                 try {
                     withTimeoutOrNull(TOKENLESS_AUDIO_TIMEOUT_MS) {
-                        extract(
-                            excludedClients,
-                            extractHints.copy(playbackClientOverrideId = WebPoTokenHealth.TOKENLESS_AUDIO_CLIENT, wantVideo = false),
-                        )
+                        extract(excludedClients, extractHints.copy(playbackClientOverrideId = client))
                     }
                 } catch (error: StreamResolveException) {
-                    YtLogger.w(TAG, "tokenless audio preference failed; trying the remaining clients")
+                    YtLogger.w(TAG, "tokenless audio client $client failed; trying the remaining clients")
                     null
                 }.also { if (it == null) lastSelectionFailure = null }
-            } else {
-                null
             }
         if (tokenlessStream != null) preferredTimedOut = false
         val preferredStream =
@@ -884,7 +892,7 @@ class DefaultStreamResolver(
                 extractPreferred()
             } else {
                 withTimeoutOrNull(PREFERRED_CLIENT_TIMEOUT_MS) {
-                    (
+                    try {
                         if (!extractHints.wantVideo && !isLive && !extractHints.sabrFirst && extractHints.allowSabr &&
                             extractHints.playbackClientOverrideId == null
                         ) {
@@ -892,7 +900,11 @@ class DefaultStreamResolver(
                         } else {
                             extractPreferred()
                         }
-                    ).also { preferredTimedOut = false }
+                    } catch (error: StreamResolveException) {
+                        // A redirected watch page or one unreachable client must not keep the deferred clients from trying.
+                        lastSelectionFailure = error
+                        null
+                    }.also { preferredTimedOut = false }
                 }
             }
         val preferredFailure = lastSelectionFailure

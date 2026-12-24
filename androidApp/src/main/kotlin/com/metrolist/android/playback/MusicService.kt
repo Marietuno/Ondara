@@ -1762,6 +1762,8 @@ class MusicService :
                     )
                 }
 
+            // Music video streams fail in ways their audio does not, so the last request asks for the audio alone.
+            if (budget.requestsRemaining <= 1 && hints.wantVideo) hints = song.toAndroidContentHints(wantVideo = false)
             val recoveryResource =
                 recoverPlaybackResource(
                     streamResolver = streamResolver,
@@ -2279,7 +2281,7 @@ class MusicService :
                             replaceCurrentQueueItem = playbackSong.id != request.song.id,
                         )
                     ) {
-                        if (budget.urlRefreshesRemaining < 2) {
+                        if (budget.urlRefreshesRemaining < PlaybackRecoveryBudget.URL_REFRESHES) {
                             urlRecoveryBudget =
                                 PlaybackRecoveryBudget.starting(SystemClock.elapsedRealtime()).copy(
                                     urlRefreshesRemaining = budget.urlRefreshesRemaining,
