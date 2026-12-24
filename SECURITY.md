@@ -1,11 +1,7 @@
-# Security policy
+# Seguridad / Security
 
-## Supported versions
+**Castellano.** Solo la última versión recibe correcciones de seguridad. No publiques una vulnerabilidad en un *issue*: envíala en
+privado desde [Security → Report a vulnerability](https://github.com/Marietuno/Ondara/security/advisories/new), con la versión afectada y los pasos para reproducirla.
 
-Only the latest release receives security fixes.
-
-## Reporting a vulnerability
-
-Do not report security vulnerabilities in public issues.
-
-Email security@metrolist.cc with a description of the issue, the affected version and steps to reproduce it. We will acknowledge your report and update you as we work on a fix.
+**English.** Only the latest release receives security fixes. Do not report vulnerabilities in public issues: send them privately through
+[Security → Report a vulnerability](https://github.com/Marietuno/Ondara/security/advisories/new), with the affected version and steps to reproduce.

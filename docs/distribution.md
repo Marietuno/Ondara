@@ -34,7 +34,7 @@ After each stable release, the `winget` job in `release.yml` runs [winget-releas
 
 Nothing polls for releases. After publication, the `homebrew` job in `release.yml` calls the tap's reusable `update.yml`, which points both at the new release using its `SHA256SUMS` and pushes with a write deploy key, passed in as the `HOMEBREW_TAP_DEPLOY_KEY` secret. The push starts the tap's `test.yml`, which runs `brew style`, `brew audit` and an install of each on macOS and Linux. The tap stores the same key as `DEPLOY_KEY`, so you can rerun `update.yml` there by hand.
 
-Run `brew style --cask PATH` and `brew audit --cask --online TOKEN` in the tap. Test both architectures and follow [unsigned-app installation](install/macos.md#install-and-verify).
+Run `brew style --cask PATH` and `brew audit --cask --online TOKEN` in the tap. Test both architectures and follow the unsigned-app installation steps.
 
 ## Scoop
 

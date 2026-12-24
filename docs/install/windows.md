@@ -2,34 +2,26 @@
 
 ## Requirements and download
 
-Use Windows 10 or later on x64. Choose the stable installer when available, or the portable ZIP, through [the download channels](README.md#get-the-package). The x64 package is a native executable that needs no Java; the ARM64 package includes Java. Login requires Microsoft Edge WebView2 Runtime.
+Use Windows 10 or later on x64. Download `Ondara-Desktop-Windows.zip` from [the releases page](README.md#get-the-package). Login requires
+Microsoft Edge WebView2 Runtime, which Windows 11 already includes.
 
 ## Install and verify
 
-1. [Verify the checksum](README.md#verify-a-download).
-2. Run the installer, or extract the complete portable ZIP to a writable directory.
-3. Launch Metrolist and check playback and login.
-4. Restart and confirm that saved credentials return.
+1. Extract the complete ZIP to a folder you can write to.
+2. Open `Ondara.exe` and check playback and login.
+3. Restart it and confirm that you are still logged in.
 
-Keep the extracted runtime and helper files with the executable. A portable ZIP does not register an installed application or Start Menu entry.
-
-## Scoop
-
-The [Metrolist bucket](https://github.com/MetrolistGroup/scoop-bucket) installs the portable ZIP for x64 or ARM64 and follows stable releases:
-
-```powershell
-scoop bucket add metrolist https://github.com/MetrolistGroup/scoop-bucket
-scoop install metrolist/metrolist
-```
-
-Scoop adds a Start Menu shortcut. Update with `scoop update metrolist` and remove with `scoop uninstall metrolist`. The in-app updater does not install over a Scoop copy.
+Keep the extracted files together. The portable ZIP does not add a Start Menu entry.
 
 ## Update and uninstall
 
-Back up first. Registered installations can use the stable installer update in settings. Portable installations replace their extracted directory after quitting. See [desktop updates](../desktop.md#updates-and-restore).
+[Back up first](README.md#before-updating-or-uninstalling). Ondara checks for new versions by itself; see
+[desktop updates](../desktop.md#updates-and-restore).
 
-Uninstall a registered copy through Windows Settings, Apps. For portable copies, delete the extracted directory and shortcuts. Profile data and music outside it can remain. Sign out first if removing saved credentials.
+To uninstall, sign out if you want to remove saved credentials, then delete the extracted folder and any shortcuts. Profile data and music
+outside it can remain.
 
 ## Common problems
 
-Confirm the source and checksum before allowing a blocked download. Do not disable Windows security globally. For failed login, check WebView2 Runtime and the bundled helper. Include the [desktop log](../desktop.md#logs-and-profiling) in a failure report.
+Do not disable Windows security globally. For failed login, check WebView2 Runtime and the bundled helper. Include the
+[desktop log](../desktop.md#logs-and-profiling) in a failure report.
