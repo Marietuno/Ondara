@@ -1,5 +1,4 @@
 package com.metrolist.shared.utils
 
-import com.metrolist.shared.BuildConfig
-
-fun isCrashReportingAvailable(appVersion: String = BuildConfig.APP_VERSION): Boolean = '+' !in appVersion
+// Ondara has no crash reporting service, so the option stays hidden and nothing is sent.
+fun isCrashReportingAvailable(): Boolean = false

@@ -6,6 +6,7 @@ import kotlinx.serialization.json.Json
 
 /** The repository's latest stable release; GitHub excludes drafts and prereleases from `releases/latest`. */
 const val LATEST_RELEASE_URL = "https://api.github.com/repos/Marietuno/Ondara/releases/latest"
+const val PRIVACY_POLICY_URL = "https://github.com/Marietuno/Ondara/blob/main/PRIVACY.md"
 
 @Serializable
 data class LatestRelease(

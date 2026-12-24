@@ -92,6 +92,7 @@ import com.metrolist.shared.ui.components.GroupedListItem
 import com.metrolist.shared.ui.icons.MetrolistIcons
 import com.metrolist.shared.ui.navigation.PredictiveNavigationContent
 import com.metrolist.shared.ui.utils.verticalScrollWithDrag
+import com.metrolist.shared.update.PRIVACY_POLICY_URL
 import org.jetbrains.compose.resources.stringResource
 
 enum class OnboardingPage {
@@ -328,7 +329,7 @@ private fun OnboardingPageLayout(
 @Composable
 private fun PrivacyLink() {
     val uriHandler = LocalUriHandler.current
-    val privacyUrl = "https://metrolist.cc/privacy"
+    val privacyUrl = PRIVACY_POLICY_URL
     var openFailed by remember { mutableStateOf(false) }
     Column {
         TextButton(

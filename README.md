@@ -64,5 +64,7 @@ cd Ondara
 Creador: **Mario Miras** ([@Marietuno](https://github.com/Marietuno)). Licencia [GPL-3.0](LICENSE): puedes usarla, cambiarla y compartirla si
 conservas los avisos de autoría y publicas tus cambios con la misma licencia al distribuirlos.
 
+[Política de privacidad](PRIVACY.md)
+
 <sub>Ondara es una versión modificada de Metrolist. Créditos en [AUTHORS.md](AUTHORS.md). No está afiliada a YouTube ni a Google LLC; las marcas
 pertenecen a sus dueños.</sub>
