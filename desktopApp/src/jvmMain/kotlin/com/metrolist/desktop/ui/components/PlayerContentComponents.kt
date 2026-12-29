@@ -98,6 +98,8 @@ import com.metrolist.shared.ui.utils.verticalScrollWithDrag
 import com.metrolist.shared.utils.ShareUrls
 import com.metrolist.shared.utils.formatDuration
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import org.jetbrains.compose.resources.stringResource
 import kotlin.math.abs
 import kotlin.time.Duration.Companion.milliseconds
@@ -140,7 +142,13 @@ fun PlayerCoreContent(
     toggleWindowFullscreen: () -> Unit,
 ) {
     val playerMenu = rememberCursorContextMenuState()
-    val castState by PlayerState.castManager.state.collectAsState()
+    val castConnection =
+        remember {
+            PlayerState.castManager.state
+                .map { it.isConnected }
+                .distinctUntilChanged()
+        }
+    val isCasting by castConnection.collectAsState(PlayerState.castManager.state.value.isConnected)
     val isListenTogetherGuest = ListenTogetherState.isListenTogetherGuest()
     var showCastDialog by remember { mutableStateOf(false) }
     var showDetailsDialog by remember { mutableStateOf(false) }
@@ -399,7 +407,7 @@ fun PlayerCoreContent(
                         },
                     isSubtitleActive = PlayerState.isSubtitleActive,
                     onCastClick = if (!isListenTogetherGuest) ({ showCastDialog = true }) else null,
-                    isCasting = castState.isConnected,
+                    isCasting = isCasting,
                     onFullscreenClick = toggleWindowFullscreen,
                     isFullscreen = PlayerState.isFullscreen || UiState.isNativeFullscreen,
                 )
@@ -457,7 +465,7 @@ fun PlayerCoreContent(
 @Composable
 fun PlayerProgressSection() {
     val position = rememberPlaybackSecondPosition()
-    val bufferedPosition by PlayerState.playbackBufferedPosition.collectAsSecondsState()
+    val bufferedPosition = PlayerState.playbackBufferedPosition.collectAsSecondsState()
     val duration by PlayerState.playbackDuration.collectAsState()
     val isPlaying = PlayerState.isPlaying
     val isListenTogetherGuest = ListenTogetherState.isListenTogetherGuest()
@@ -469,7 +477,6 @@ fun PlayerProgressSection() {
     // Read the initial slider value without subscribing this row to position samples.
     val sampledProgress = if (duration > 0L) PlayerState.playbackPosition.value.toFloat() / duration else 0f
     val maxProgress = if (PlayerState.isCrossfading) 0.995f else 1f
-    val bufferedProgress = if (duration > 0) (bufferedPosition.toFloat() / duration.toFloat()).coerceIn(0f, 1f) else 0f
 
     var isDragging by remember { mutableStateOf(false) }
     var pendingSeekTargetMs by remember { mutableStateOf<Long?>(null) }
@@ -559,7 +566,13 @@ fun PlayerProgressSection() {
                 style = Settings.shared.sliderStyle,
                 isPlaying = isPlaying,
                 color = MaterialTheme.colorScheme.primary,
-                bufferedValue = bufferedProgress,
+                bufferedValueProvider = {
+                    if (duration > 0L) {
+                        (bufferedPosition.value.toFloat() / duration.toFloat()).coerceIn(0f, 1f)
+                    } else {
+                        0f
+                    }
+                },
                 enabled = canSeek,
                 modifier =
                     Modifier
