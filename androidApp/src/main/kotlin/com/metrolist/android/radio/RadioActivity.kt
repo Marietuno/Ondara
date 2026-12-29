@@ -576,9 +576,16 @@ private fun StationLogo(
                 .clip(RoundedCornerShape(8.dp))
                 .background(MaterialTheme.colorScheme.surfaceVariant),
     ) {
-        Icon(MetrolistIcons.Outlined.Radio, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+        // Many station logos are missing or transparent, so the radio icon shows only until a logo has loaded.
+        var loaded by remember(station.favicon) { mutableStateOf(false) }
+        if (!loaded) Icon(MetrolistIcons.Outlined.Radio, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
         if (station.favicon.isNotBlank()) {
-            AsyncImage(model = station.favicon, contentDescription = null, modifier = Modifier.fillMaxSize())
+            AsyncImage(
+                model = station.favicon,
+                contentDescription = null,
+                onSuccess = { loaded = true },
+                modifier = Modifier.fillMaxSize(),
+            )
         }
     }
 }

@@ -10,6 +10,7 @@ import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.IOException
+import java.util.Locale
 import java.util.concurrent.TimeUnit
 
 @Serializable
@@ -29,10 +30,12 @@ data class RadioStation(
     val streamUrl: String get() = urlResolved.ifBlank { url }
     val isHls: Boolean get() = hls == 1 || streamUrl.substringBefore('?').endsWith(".m3u8", ignoreCase = true)
     val displayName: String get() = name.trim()
+    private val localizedCountry: String
+        get() = if (countryCode.isBlank()) country else Locale("", countryCode).displayCountry.ifBlank { country }
     val subtitle: String
         get() =
             listOfNotNull(
-                country.takeIf { it.isNotBlank() },
+                localizedCountry.takeIf { it.isNotBlank() },
                 tags.split(',').map { it.trim() }.filter { it.isNotEmpty() }.take(3).joinToString(", ").takeIf { it.isNotBlank() },
             ).joinToString(" · ")
     val qualityLabel: String

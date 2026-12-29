@@ -70,6 +70,10 @@ abstract class BuildOpusJni
         @get:Internal
         abstract val workDirectory: DirectoryProperty
 
+        // Some tools mistake ninja.exe for a game of the same name, so a machine can point to a renamed copy.
+        @get:Internal
+        abstract val ninjaPath: Property<String>
+
         @get:OutputDirectory
         abstract val outputDirectory: DirectoryProperty
 
@@ -95,7 +99,7 @@ abstract class BuildOpusJni
                         buildDir,
                         "-G",
                         "Ninja",
-                        "-DCMAKE_MAKE_PROGRAM=${cmakeBin.resolve("ninja$executableSuffix")}",
+                        "-DCMAKE_MAKE_PROGRAM=${ninjaPath.orNull ?: cmakeBin.resolve("ninja$executableSuffix")}",
                         "-DCMAKE_TOOLCHAIN_FILE=${ndk.resolve("build/cmake/android.toolchain.cmake")}",
                         "-DANDROID_ABI=$abi",
                         "-DANDROID_PLATFORM=android-${minSdk.get()}",
@@ -141,6 +145,7 @@ val buildOpusJni =
         abis.set(opusAbis)
         minSdk.set(24)
         sdkDirectory.set(androidComponents.sdkComponents.sdkDirectory)
+        ninjaPath.set(providers.gradleProperty("ondara.ninjaPath"))
         workDirectory.set(layout.buildDirectory.dir("opus-cmake"))
         outputDirectory.set(layout.buildDirectory.dir("opus-jniLibs"))
     }

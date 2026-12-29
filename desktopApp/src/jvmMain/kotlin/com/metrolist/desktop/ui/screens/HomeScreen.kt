@@ -2,6 +2,7 @@
 
 package com.metrolist.desktop.ui.screens
 
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -9,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.layout.LazyLayoutCacheWindow
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.ButtonDefaults
@@ -74,10 +76,15 @@ import com.metrolist.shared.ui.screens.toHomeSection
 import com.metrolist.shared.ui.theme.MdSpacing
 import org.jetbrains.compose.resources.stringResource
 
+// Home shelves are expensive to compose, so prepare a screenful in each direction between frames instead of while scrolling.
+@OptIn(ExperimentalFoundationApi::class)
+private val homeCacheWindow = LazyLayoutCacheWindow(aheadFraction = 1f, behindFraction = 1f)
+
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun HomeScreen() {
     val uiState = HomeState.uiState
-    val listState = rememberLazyListState()
+    val listState = rememberLazyListState(cacheWindow = homeCacheWindow)
     val contextMenu = rememberCursorContextMenuState()
     var selectedMenuItem by remember { mutableStateOf<YTItem?>(null) }
     var showSurpriseMenu by remember { mutableStateOf(false) }

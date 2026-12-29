@@ -4083,8 +4083,6 @@
     <!-- Translators: Imperative action label for export; retained for translation compatibility but not currently referenced by app code. -->
 
     <!-- Desktop: ui/components internationalization -->
-    <!-- Product name used for the compact desktop navigation destination. -->
-    <string name="desktop_navigation_together" translatable="false">Together</string>
     <!-- Translators: Imperative action label for toggle sidebar; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Label for done editing; retained for translation compatibility but not currently referenced by app code. -->
     <!-- Translators: Imperative action label for edit sidebar in the desktop app. -->

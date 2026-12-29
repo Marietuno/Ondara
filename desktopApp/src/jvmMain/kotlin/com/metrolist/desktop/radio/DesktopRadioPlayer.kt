@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
-import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -55,7 +54,6 @@ import com.metrolist.shared.generated.resources.radio_remove_favorite
 import com.metrolist.shared.generated.resources.volume
 import com.metrolist.shared.radio.RadioStation
 import com.metrolist.shared.settings.Settings
-import com.metrolist.shared.ui.components.images.AsyncImage
 import com.metrolist.shared.ui.components.PlayerPrimaryControls
 import com.metrolist.shared.ui.icons.MetrolistIcons
 import com.metrolist.shared.ui.navigation.Screen
@@ -151,8 +149,7 @@ private fun StationInfo(
                     .clip(RoundedCornerShape(8.dp))
                     .background(colorScheme.surfaceVariant),
         ) {
-            Icon(MetrolistIcons.Outlined.Radio, contentDescription = null, tint = colorScheme.onSurfaceVariant)
-            if (station.favicon.isNotBlank()) AsyncImage(url = station.favicon, modifier = Modifier.fillMaxSize())
+            StationLogoImage(station, colorScheme.onSurfaceVariant)
         }
         Spacer(Modifier.width(10.dp))
         Column(Modifier.weight(1f, fill = false)) {

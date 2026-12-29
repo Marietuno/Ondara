@@ -34,6 +34,7 @@ import com.metrolist.shared.settings.ThemePaletteStyle
 import com.metrolist.shared.settings.YouTubeCanvasMode
 import com.metrolist.shared.settings.desktopDefaultOpenTab
 import com.metrolist.shared.settings.desktopDefaultOpenTabs
+import com.metrolist.shared.settings.isDesktopLinux
 import com.metrolist.shared.settings.isDesktopMac
 import com.metrolist.shared.settings.normalizeDefaultOpenTab
 import com.metrolist.shared.settings.updateDefaultOpenTab
@@ -109,7 +110,8 @@ internal fun SettingsUiRegistryBuilder.registerAppearanceSettings(host: SharedSe
                     selectedChoiceId = settings.appIcon,
                 ) { host.onHostChoiceSelected(SettingsHostChoice.APP_ICON, it) }
             }
-            if (host.platform == SettingsPlatform.DESKTOP) {
+            // Matugen only runs on Linux; keep the switch reachable wherever it is already on.
+            if (host.platform == SettingsPlatform.DESKTOP && (isDesktopLinux() || settings.matugenTheme)) {
                 switch(
                     id = "matugen",
                     title = stringResource(Res.string.matugen_colors),

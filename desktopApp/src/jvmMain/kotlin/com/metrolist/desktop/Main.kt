@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -77,6 +78,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.DpSize
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import androidx.compose.ui.window.WindowPlacement
@@ -645,7 +647,18 @@ private fun DesktopWindowScope.AppContent(
             }
             YouTubeSyncSnackbar(AppState.snackbarHostState)
             val snackbarScheme = rememberUpdatedState(colorScheme)
-            SnackbarHost(AppState.snackbarHostState, modifier = Modifier.align(Alignment.BottomCenter)) { data ->
+            // Messages must not cover playback controls: above the player bar, or at the top over the expanded player.
+            SnackbarHost(
+                AppState.snackbarHostState,
+                modifier =
+                    if (isExpandedPlayerVisible) {
+                        Modifier.align(Alignment.TopCenter).padding(top = 48.dp)
+                    } else {
+                        Modifier
+                            .align(Alignment.BottomCenter)
+                            .offset { IntOffset(0, -UiState.bottomPlayerHeightPx) }
+                    },
+            ) { data ->
                 val scheme = snackbarScheme.value
                 Snackbar(
                     snackbarData = data,

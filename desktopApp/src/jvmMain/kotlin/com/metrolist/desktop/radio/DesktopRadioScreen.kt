@@ -39,8 +39,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import coil3.compose.AsyncImage
 import com.metrolist.shared.generated.resources.Res
 import com.metrolist.shared.generated.resources.radio_add_favorite
 import com.metrolist.shared.generated.resources.radio_all_countries
@@ -59,7 +61,6 @@ import com.metrolist.shared.radio.RadioCountry
 import com.metrolist.shared.radio.RadioQuery
 import com.metrolist.shared.radio.RadioStation
 import com.metrolist.shared.radio.RadioTag
-import com.metrolist.shared.ui.components.images.AsyncImage
 import com.metrolist.shared.ui.icons.MetrolistIcons
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -288,6 +289,24 @@ private fun StationRow(
     }
 }
 
+// Many station logos are missing or transparent, so the radio icon shows only until a logo has loaded.
+@Composable
+internal fun StationLogoImage(
+    station: RadioStation,
+    iconTint: Color,
+) {
+    var loaded by remember(station.favicon) { mutableStateOf(false) }
+    if (!loaded) Icon(MetrolistIcons.Outlined.Radio, contentDescription = null, tint = iconTint)
+    if (station.favicon.isNotBlank()) {
+        AsyncImage(
+            model = station.favicon,
+            contentDescription = null,
+            onSuccess = { loaded = true },
+            modifier = Modifier.fillMaxSize(),
+        )
+    }
+}
+
 @Composable
 private fun StationLogo(
     station: RadioStation,
@@ -301,7 +320,6 @@ private fun StationLogo(
                 .clip(RoundedCornerShape(8.dp))
                 .background(MaterialTheme.colorScheme.surfaceVariant),
     ) {
-        Icon(MetrolistIcons.Outlined.Radio, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
-        if (station.favicon.isNotBlank()) AsyncImage(url = station.favicon, modifier = Modifier.fillMaxSize())
+        StationLogoImage(station, MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }

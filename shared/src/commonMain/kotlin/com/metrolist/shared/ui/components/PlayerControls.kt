@@ -293,7 +293,13 @@ fun PlayerPrimaryControls(
                 )
             } else {
                 Row(
-                    modifier = Modifier.padding(horizontal = if (isCompact) 0.dp else 8.dp),
+                    // The play glyph carries empty space on its left, so a wider end margin keeps icon and label visually centered.
+                    modifier =
+                        when {
+                            isCompact -> Modifier
+                            showLabels -> Modifier.padding(start = 12.dp, end = 20.dp)
+                            else -> Modifier.padding(horizontal = 8.dp)
+                        },
                     horizontalArrangement = Arrangement.Center,
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
